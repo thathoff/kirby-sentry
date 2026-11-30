@@ -8,7 +8,7 @@ use function Sentry\configureScope;
 use Sentry\State\Scope;
 
 Kirby::plugin("thathoff/sentry", [
-    'config' => [
+    'options' => [
         'dsn' => null,
         'environment' => 'production',
         'addUserContext' => true,
