@@ -27,5 +27,16 @@
   "extra": {
     "installer-name": "sentry",
     "kirby-cms-path": false
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^2.1"
+  },
+  "config": {
+    "allow-plugins": {
+      "getkirby/composer-installer": true
+    }
+  },
+  "scripts": {
+    "phpstan": "phpstan analyse --memory-limit=1G"
   }
 }

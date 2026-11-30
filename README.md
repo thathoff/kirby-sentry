@@ -17,7 +17,7 @@ since Kirby 3.6.1.
 - [Download this plugin](https://github.com/thathoff/kirby-sentry/archive/refs/heads/master.zip)
 - Extract the archive
 - Move folder into the `site/plugins` directory
-- Run `composer install` inside this folder to install the Sentry SDK required by the plugin
+- Run `composer install --no-dev` inside this folder to install the Sentry SDK required by the plugin
 
 ## Configuration
 
