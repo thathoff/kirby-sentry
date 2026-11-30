@@ -1,10 +1,15 @@
 # Kirby Sentry Plugin
 
-This is a plugin for [Kirby](http://getkirby.com) (> 3.6.1) that logs errors and exceptions to
+This is a plugin for [Kirby](http://getkirby.com) that logs errors and exceptions to
 [Sentry](https://sentry.io/) and other Sentry compatible error trackers (eg. GitLab).
 
-⚠️ **Please Note:** Kirby versions before 3.6.1 are not supported because the `system.exception` hook is only available
-since Kirby 3.6.1.
+## Requirements
+
+This plugin supports the following Kirby versions:
+
+- Kirby 4
+- Kirby 5
+- Kirby 6
 
 ## Installation
 
