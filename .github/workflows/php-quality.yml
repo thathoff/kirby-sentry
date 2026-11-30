@@ -1,0 +1,32 @@
+name: PHP Quality
+
+on:
+  [push]
+
+jobs:
+  php-quality:
+    name: Kirby ${{ matrix.kirby }}
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        kirby: ['^4.0', '^5.0', '^6.0']
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          coverage: none
+
+      - name: Install dependencies
+        run: |
+          composer require "getkirby/cms:${{ matrix.kirby }}" --no-update --no-interaction
+          composer update --no-progress --prefer-dist --with-all-dependencies --no-interaction
+
+      - name: Run PHPStan
+        run: composer phpstan
