@@ -25,7 +25,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          composer require "getkirby/cms:${{ matrix.kirby }}" --no-update --no-interaction
+          composer require --dev "getkirby/cms:${{ matrix.kirby }}" --no-update --no-interaction
           composer update --no-progress --prefer-dist --with-all-dependencies --no-interaction
 
       - name: Run PHPStan

@@ -5,7 +5,7 @@
   "license": "MIT",
   "require": {
     "getkirby/composer-installer": "^1.1",
-    "getkirby/cms": "^3.6.1|^4.0.0|^5.0.0|^6.0.0",
+    "php": ">=7.4",
     "sentry/sentry": "^3.1|^4.0"
   },
   "authors": [
@@ -26,10 +26,14 @@
   ],
   "extra": {
     "installer-name": "sentry",
-    "kirby-cms-path": false
+    "kirby-cms-path": false,
+    "kirby": {
+      "compatible": "^3.6.1 || ^4.0 || ^5.0 || ^6.0"
+    }
   },
   "require-dev": {
-    "phpstan/phpstan": "^2.1"
+    "phpstan/phpstan": "^2.1",
+    "getkirby/cms": "^3.6.1 || ^4.0 || ^5.0 || ^6.0"
   },
   "config": {
     "allow-plugins": {
